@@ -77,6 +77,7 @@ La chiamata all'API è fatta alla riga 24,
   const response = await GuessToApi(guess);
 ```
 Dovendo aspettare la risposta dell'API è stato utilizzato **await** e quindi anche **async** nella costruzione della funzione handleSubmit().
+Inolte nel caso in cui la parola francese, l'errore prodotto viene mostrato solamente nel LOG dell'API e nell'applicazione non viene salvata la parola.
 
 ## Reverse Engineering dell'API
 Utilizzando BurpSuite ed intercettando il traffico di rete, cliccando su envoyer, scopriamo che l'endpoint contenente il nostro score, che è la percentuale di validità semantica, è
